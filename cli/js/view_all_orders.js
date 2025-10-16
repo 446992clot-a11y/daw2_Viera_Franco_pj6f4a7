@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     ordersList.innerHTML = `<p class="text-white">Loading orders...</p>`;
 
     const protocol = window.location.protocol;
-    const url = `${protocol}//localhost/daw.pj6/eComerce/srv/view_orders.php`;
+    const url = `${protocol}//francoviera/daw.pj6/eComerce/srv/view_orders.php`;
 
     try {
       const res = await fetch(url);
@@ -21,7 +21,6 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // Mostrar todos los pedidos
       ordersList.innerHTML = data.orders.map(o => `
         <div class="card mb-3">
           <div class="card-body">

@@ -1,1 +1,57 @@
-a:2:{i:0;a:7:{s:9:"orderCode";s:3:"555";s:10:"clientName";s:6:"Franco";s:7:"address";s:19:"calle mallorca. 171";s:5:"email";s:19:"446992.clot@fje.edu";s:5:"phone";s:10:"6113717828";s:8:"products";a:1:{i:0;a:3:{s:4:"name";s:6:"Apples";s:5:"price";i:3;s:8:"quantity";i:1;}}s:12:"totalWithIVA";s:4:"3.63";}i:1;a:7:{s:9:"orderCode";s:2:"77";s:10:"clientName";s:6:"Franco";s:7:"address";s:19:"calle mallorca. 171";s:5:"email";s:19:"446992.clot@fje.edu";s:5:"phone";s:10:"6113717828";s:8:"products";a:3:{i:0;a:3:{s:4:"name";s:6:"Apples";s:5:"price";i:3;s:8:"quantity";i:1;}i:1;a:3:{s:4:"name";s:7:"Oranges";s:5:"price";i:4;s:8:"quantity";i:1;}i:2;a:3:{s:4:"name";s:6:"Mangos";s:5:"price";i:5;s:8:"quantity";i:1;}}s:12:"totalWithIVA";s:5:"14.52";}}
+[
+    {
+        "orderCode": "88",
+        "clientName": "roc",
+        "address": "calle mallorca. 171",
+        "email": "446992.clot@fje.edu",
+        "phone": "6113717828",
+        "products": [
+            {
+                "name": "Apples",
+                "price": 3,
+                "quantity": 1
+            },
+            {
+                "name": "Bananas",
+                "price": 2,
+                "quantity": 1
+            },
+            {
+                "name": "Oranges",
+                "price": 4,
+                "quantity": 1
+            },
+            {
+                "name": "Mangos",
+                "price": 5,
+                "quantity": 1
+            }
+        ],
+        "totalWithIVA": "16.94"
+    },
+    {
+        "orderCode": "432423",
+        "clientName": "Roc Vidal",
+        "address": "Avinguda Morera 9-11. 1-1",
+        "email": "rocvidalestruch@gmail.com",
+        "phone": "658807731",
+        "products": [
+            {
+                "name": "Apples",
+                "price": 3,
+                "quantity": 1
+            },
+            {
+                "name": "Bananas",
+                "price": 2,
+                "quantity": 1
+            },
+            {
+                "name": "Oranges",
+                "price": 4,
+                "quantity": 1
+            }
+        ],
+        "totalWithIVA": "10.89"
+    }
+]

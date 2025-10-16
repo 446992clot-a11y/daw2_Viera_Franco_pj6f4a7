@@ -5,7 +5,7 @@ document.getElementById('searchForm').addEventListener('submit', async (e) => {
   if (!code) return;
 
   const protocol = window.location.protocol;
-  const baseURL = `${protocol}//localhost/daw.pj6/eComerce/srv/view_order.php`;
+  const baseURL = `${protocol}//francoviera/daw.pj6/eComerce/srv/view_order.php`;
 
   try {
     const res = await fetch(baseURL, {
